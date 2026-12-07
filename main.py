@@ -3,7 +3,7 @@
 import os
 
 TEXT = (
-    "Bitcoin trades at $47,493 on 7 December 2026, up 7.6% in 24 hours "
+    "Bitcoin trades at $47,493 on 7 December 2026, up 7.6% in a day "
     "after sliding to about $44,000 earlier in the week. The rebound is a "
     "relief rally, not a trend change: spot ETF flows turned positive again, "
     "exchange balances keep drifting lower, and funding rates are flat, so "
